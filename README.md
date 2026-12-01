@@ -94,4 +94,3 @@ Several key ideas came from the Kaggle community, all used on the same folds:
 - **goodpjw2008**: digit keys, tiny trees and the published wide stack and prediction artifacts (`s6e11-fraud-series-artifacts`)
 - **Yash Teotia**: "S6E11 Beginner to Expert, Every Step Measured", the stronger logistic-model recipe (pair keys, raw inputs, smoothing 50)
 - **megayak**: boosting trees from a logistic model's logit
-- The discussion post that first pointed out digit features
