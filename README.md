@@ -1,11 +1,34 @@
 # Predicting Credit Card Fraud: Kaggle Playground Series S6E11
 
+Completed [Kaggle Playground Series S6E11 — Predicting Credit Card Fraud](https://www.kaggle.com/competitions/playground-series-s6e11) (November 2026). I built and evaluated credit-card fraud classifiers using feature engineering, cross-validated target encoding, gradient-boosted trees, logistic regression, and ensembles.
+
+**Final rank: 795 / 3,769 teams — top 21.1%** (as shown on my final competition leaderboard).
+
+- **Selected independent-model submission** (`v7_full.csv`): **0.94844 private ROC AUC**, **0.95156 public ROC AUC**.
+- **Highest private ROC AUC shown among my independent-model submissions** (`v8_full.csv`): **0.94848** (not selected for the final leaderboard).
+- **Selected community-assisted stack** (`public_stack.csv`): **0.94818 private ROC AUC**, **0.95277 public ROC AUC**. This submission blended published predictions from another competitor and is **not** represented as an independently developed model.
+
 My solution notebooks for [Playground Series Season 6, Episode 11](https://www.kaggle.com/competitions/playground-series-s6e11). The task is to predict `is_fraud` for card transactions; submissions are scored by ROC AUC.
 
 - 699,960 training rows, 299,984 test rows, 24 features, 1.67% fraud
 - All models are validated on the same split: `StratifiedKFold(5, shuffle=True, random_state=42)`
 
-## Results
+## Final leaderboard performance
+
+The competition ended on **November 30, 2026**; final rankings are determined using the private test split. Submissions were evaluated by **area under the ROC curve (ROC AUC)**, with higher being better.
+
+| Submission | Contribution | Public AUC | Private AUC | Selected for final scoring? |
+|---|---|---:|---:|:---:|
+| `v7_full.csv` | My own modeling pipeline | 0.95156 | **0.94844** | Yes |
+| `public_stack.csv` | Community-assisted stack using published predictions | **0.95277** | 0.94818 | Yes |
+| `v8_full.csv` | My own modeling pipeline | 0.95112 | **0.94848** | No |
+| `v7_mix.csv` | My own model blend | 0.95148 | 0.94844 | No |
+
+**Placement:** **795th of 3,769** (approximately the **top 21.1%**). These scores come from the competition submission results after closing; the private scores were not visible during model development.
+
+**Takeaway:** The community-assisted stack had the strongest *public* score but a weaker *private* score than the selected independent model. This illustrates why public leaderboard optimization alone is not a reliable measure of final generalization. The highest private score shown for an independent model (`v8_full.csv`) was not selected, so it should not be described as the official selected score.
+
+## Experiment history (cross-validation and public leaderboard)
 
 | Step | Model | CV AUC | Public LB |
 |---|---|---|---|
